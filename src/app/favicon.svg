@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 500" width="100%" height="100%">
+  <defs>
+    <style>
+      .brand-text-primary {
+        font-family: 'Montserrat', 'Inter', 'Segoe UI', sans-serif;
+        font-weight: 800;
+        fill: #2A3042;
+        font-size: 54px;
+      }
+      .brand-text-secondary {
+        font-family: 'Montserrat', 'Inter', 'Segoe UI', sans-serif;
+        font-weight: 400;
+        fill: #34c388;
+        font-size: 54px;
+      }
+    </style>
+  </defs>
+
+  <!-- Background container to ensure it stays a perfect square -->
+  <rect width="500" height="500" fill="transparent" />
+
+  <!-- Centered Typography -->
+  <text x="50%" y="50%" dominant-baseline="middle" text-anchor="middle">
+    <tspan class="brand-text-primary">Indah</tspan>
+    <tspan class="brand-text-secondary">Mall</tspan>
+  </text>
+</svg>

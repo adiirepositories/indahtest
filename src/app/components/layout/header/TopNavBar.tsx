@@ -17,7 +17,7 @@ import {
 
 const TopNavBar = () => {
   return (
-    <header className="w-full font-['Be_Vietnam_Pro',sans-serif] bg-white border-b border-[#f0ebe7]">
+    <header className="sticky top-0 z-50 w-full font-['Be_Vietnam_Pro',sans-serif] bg-white border-b border-[#f0ebe7]">
       {/* Top Utility Bar */}
       <div className="bg-[#fef8f3] border-b border-[#f0ebe7] py-2 px-6">
         <div className="max-w-7xl mx-auto flex justify-end gap-6">

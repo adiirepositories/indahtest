@@ -128,7 +128,17 @@ const products: ProductRecommendation[] = recommendationsData?.data || [];
           {/* Product Cards Grid/Scroll */}
           <div 
             ref={scrollContainerRef}
-            className="flex gap-4 overflow-x-hidden  scrollbar-hide pb-4 snap-x"
+             className="
+flex
+gap-4
+overflow-x-auto
+scroll-smooth
+snap-x
+touch-pan-x
+[-webkit-overflow-scrolling:touch]
+scrollbar-hide
+"
+           // className="flex gap-4 overflow-x-hidden  scrollbar-hide pb-4 snap-x"
           >
             {products.map((product) => (
               <div 

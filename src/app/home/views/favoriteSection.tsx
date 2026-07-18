@@ -90,7 +90,7 @@ gap-4
 overflow-x-auto
 scroll-smooth
 snap-x
-touch-pan-x
+ [touch-action:auto]
 [-webkit-overflow-scrolling:touch]
 scrollbar-hide
 "
@@ -100,7 +100,23 @@ scrollbar-hide
             {products.map((product) => (
               <div
                 key={product.id}
-                className="min-w-[210px] w-[210px] bg-white rounded-xl border border-[#f0ebe7] overflow-hidden hover:shadow-lg transition-shadow cursor-pointer snap-start flex flex-col"
+   className="
+    min-w-[170px]
+    w-[170px]
+    md:min-w-[190px]
+    md:w-[190px]
+    lg:min-w-[210px]
+    lg:w-[210px]
+    rounded-xl
+    border
+    border-[#f0ebe7]
+    overflow-hidden
+    bg-white
+    hover:shadow-lg
+    transition-shadow
+    shrink-0
+    snap-start
+  "
               >
                 {/* Image Section */}
                 <div className="relative aspect-square bg-[#f8f3ee] overflow-hidden">

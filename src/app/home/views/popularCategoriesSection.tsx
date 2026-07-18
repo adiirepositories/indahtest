@@ -12,7 +12,7 @@ const PopularCategoriesSection = () => {
   const categories = [
     { name: "N-Cool Series", image: "https://www.nitori.co.id/cdn/shop/files/Categories_ICON-09_208x208.jpg?v=1716867903" },
     { name: "Mattresses", image: "https://images.unsplash.com/photo-1631049307264-da0ec9d70304?q=80&w=400&auto=format&fit=crop" },
-    { name: "Kitchenware", image: "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?q=80&w=400&auto=format&fit=crop" },
+    { name: "Kitchenware", image: "https://www.nitori.co.id/cdn/shop/files/Categories_ICON-06_246x246.jpg?v=1716796307" },
     { name: "Useful Tools", image: "https://images.unsplash.com/photo-1581244277943-fe4a9c777189?q=80&w=400&auto=format&fit=crop" },
     { name: "Laundry & Cleaning", image: "https://images.unsplash.com/photo-1582735689369-4fe89db7114c?q=80&w=400&auto=format&fit=crop" },
     { name: "Trolleys & Wagons", image: "https://images.unsplash.com/photo-1586023492125-27b2c045efd7?q=80&w=400&auto=format&fit=crop" },
@@ -20,8 +20,8 @@ const PopularCategoriesSection = () => {
     { name: "Electronics", image: "https://images.unsplash.com/photo-1550009158-9ebf69173e03?q=80&w=400&auto=format&fit=crop" },
     { name: "Display Racks", image: "https://www.nitori.co.id/cdn/shop/files/Categories_ICON-01_208x208.jpg?v=1716796307"},
     { name: "Green Home", image: "https://images.unsplash.com/photo-1545241047-6083a3684587?q=80&w=400&auto=format&fit=crop" },
-    { name: "Kids & Babies", image: "https://images.unsplash.com/photo-1515488764276-beab7607c1e6?q=80&w=400&auto=format&fit=crop" },
-    { name: "Furkids", image: "https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?q=80&w=400&auto=format&fit=crop" }
+    { name: "Kids & Babies", image: "https://www.nitori.co.id/cdn/shop/files/Kids_55e076da-52d3-4661-881b-a291d1ecebee_246x246.png?v=1716797626" },
+    { name: "Furkids", image: "https://www.nitori.co.id/cdn/shop/files/Categories_ICON-04_246x246.jpg?v=1716796308" }
   ];
 
   return (

@@ -8,35 +8,22 @@ import MainBannerSection from "./views/mainBannerSection";
 import PopularCategoriesSection from "./views/popularCategoriesSection";
  import BottomBannerSection from "./views/bottomBannerSection";
 
-  import {getHomeBanners,getHomeIndahSelection, getHomeRecommendations ,getHomeFavorite,getPromoVouchers} from "../lib/api";
+  // import {getHomeBanners,getHomeIndahSelection, getHomeRecommendations ,getHomeFavorite,getPromoVouchers} from "../lib/api";
+import { getHomePageData } from "../services/getHomePageData";
 
 export default async function HomePage() {
-  // const recommendations = await getHomeRecommendations();
-  // const indahSelection = await getHomeIndahSelection();
+  const home = await getHomePageData();
 
-  const [
-    RecommendationsData,
-    IndahSelectionData,
-    FavoriteData,
-    PromoVoucerData,
-    HomeBannersData
-  ] = await Promise.all([
-    getHomeRecommendations(),
-    getHomeIndahSelection(),
-    getHomeFavorite(),
-    getPromoVouchers(),
-    getHomeBanners()
-    
-  ]);
 
+ 
   return (
     <main>
-      <MainBannerSection bannersData={HomeBannersData} />
+      <MainBannerSection bannersData={home.banners} />
       <PopularCategoriesSection />
-      <RecommendationSection recommendationsData={RecommendationsData} />
-      <IndahSelection indahSelectionData={IndahSelectionData} />
-      <FavoriteSection favoriteData={FavoriteData} />
-      <PromoVoucer PromoVoucerData={PromoVoucerData} />
+      <RecommendationSection recommendationsData={home.recommendations} />
+      <IndahSelection indahSelectionData={home.indahSelection} />
+      <FavoriteSection favoriteData={home.favorites} />
+      <PromoVoucer PromoVoucerData={home.promoVouchers} />
       <BottomBannerSection />
     </main>
   );

@@ -96,11 +96,11 @@ const TopNavBar = () => {
               Masuk
             </button>
 
-            {/* Register/Sell
+            {/* Register/Sell */}
             <button className="px-6 py-2.5 bg-[#34c388] text-white font-bold rounded-xl text-sm hover:bg-[#5a4239] transition-all shadow-lg shadow-[#6b4f44]/10 flex items-center gap-2">
               <Store size={18} />
               Mulai Jualan
-            </button> */}
+            </button>
           </div>
         </div>
 
@@ -111,29 +111,30 @@ const TopNavBar = () => {
             <input
               type="text"
               placeholder="Cari di IndahMall..."
-              className="w-full px-5 py-2.5 bg-white border-2 border-[#f8f3ee] rounded-xl outline-none focus:border-[#34c388] transition-all text-sm placeholder:text-[#ded9d4]"
+              className="    text-[#2E7D32]
+w-full px-5 py-2.5 bg-white border-2 border-[#f8f3ee] rounded-xl outline-none focus:border-[#34c388] transition-all text-sm placeholder:text-[#34c388]"
             />
 
             <button className="absolute right-1 top-1 bottom-1 w-10 rounded-lg bg-[#34c388] text-white flex items-center justify-center">
               <Search size={18} />
             </button>
           </div>
-        </div>
 
-        <div className="bg-[#fefce8]">
-          <div className="max-w-7xl mx-auto flex justify-center gap-8 text-[11px] font-semibold text-[#854d0e]">
-            <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
-              🐾 Transaksimu jadi lebih berarti di IndahMall!
-            </span>
-            <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
-              🤝 Ayo Bantu UMKM Lokal
-            </span>
-            <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
-              🛡️ Transaksi Dijamin Aman
-            </span>
-            <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
-              ✨ Harga Terbaik Buat Kamu
-            </span>
+          <div className="bg-[#fefce8]">
+            <div className="max-w-7xl mx-auto flex justify-center gap-8 text-[11px] font-semibold text-[#854d0e]">
+              <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
+                🐾 Transaksimu jadi lebih berarti di IndahMall!
+              </span>
+              <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
+                🤝 Ayo Bantu UMKM Lokal
+              </span>
+              <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
+                🛡️ Transaksi Dijamin Aman
+              </span>
+              <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
+                ✨ Harga Terbaik Buat Kamu
+              </span>
+            </div>
           </div>
         </div>
       </div>

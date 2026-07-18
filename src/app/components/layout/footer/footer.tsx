@@ -137,13 +137,7 @@ const Footer = () => {
                 />
               </a>
                
-              <a href="https://www.facebook.com/yourpage" target="_blank" rel="noopener noreferrer">
-                <img 
-                  src="https://toco.id/icons/facebook.svg" 
-                  alt="Facebook" 
-                  className="h-10 w-auto"
-                />
-              </a>
+              
             </div>
           </div>
 

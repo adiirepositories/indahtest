@@ -88,7 +88,7 @@ const mainBanners: any = bannersData.pageProps.mainBanners || [];
           
           {/* Slides Container */}
           <div 
-            className="flex transition-transform duration-700 ease-in-out"
+            className="flex transition-transform duration-300 ease-in-out"
             style={{ transform: `translateX(-${currentSlide * 100}%)` }}
           >
             {mainBanners.map((banner:any) => (

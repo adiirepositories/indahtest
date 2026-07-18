@@ -13,29 +13,59 @@ const TopNavBar = () => {
   return (
     <header className="sticky top-0 z-50 w-full font-['Be_Vietnam_Pro',sans-serif] bg-white border-b border-[#f0ebe7]">
       <div className="md:hidden">
+        <div className="bg-[#fef8f3]  ">
+          <div className="max-w-7xl mx-auto px-6 py-2 flex justify-end gap-6">
+            <a
+              href="#"
+              className="text-[11px] font-medium text-[#8d7a74] hover:text-[#34c388] transition-colors"
+            >
+              IndahMall Classified
+            </a>
+            <a
+              href="#"
+              className="text-[11px] font-medium text-[#8d7a74] hover:text-[#34c388] transition-colors"
+            >
+              Jual di IndahMall
+            </a>
+            <a
+              href="#"
+              className="text-[11px] font-medium text-[#8d7a74] hover:text-[#34c388] transition-colors"
+            >
+              Artikel
+            </a>
+          </div>
+        </div>
+
         {/* Top Row */}
         <div className="flex items-center justify-between px-4 py-3">
           <div className="flex items-center gap-2">
             {/* <div className="w-8 h-8 rounded-lg bg-[#34c388] flex items-center justify-center text-white font-bold"> */}
-              <svg
-             viewBox="0 0 463.59 463.59"
-
+            <svg
+              viewBox="0 0 463.59 463.59"
               className="w-5 h-5 text-[#34c388]"
               fill="#000000"
               aria-hidden="true"
             >
               <g>
-	<g>
-		<path d="M26.775,52.02h201.96c14.364,0,26.01-11.646,26.01-26.01S243.099,0,228.735,0H26.775C12.411,0,0.765,11.646,0.765,26.01
-			S12.411,52.02,26.775,52.02z"/>
-		<path d="M26.775,186.66h361.08c14.363,0,26.01-11.646,26.01-26.01c0-14.364-11.646-26.01-26.01-26.01H26.775
-			c-14.364,0-26.01,11.646-26.01,26.01C0.765,175.014,12.411,186.66,26.775,186.66z"/>
-		<path d="M26.775,321.3h312.121c14.363,0,26.01-11.646,26.01-26.01c0-14.363-11.646-26.01-26.01-26.01H26.775
-			c-14.364,0-26.01,11.646-26.01,26.01C0.765,309.654,12.411,321.3,26.775,321.3z"/>
-		<path d="M436.815,411.57H26.775c-14.364,0-26.01,11.646-26.01,26.01c0,14.364,11.646,26.01,26.01,26.01h410.041
-			c14.363,0,26.01-11.646,26.01-26.01C462.825,423.217,451.179,411.57,436.815,411.57z"/>
-	</g>
-</g>
+                <g>
+                  <path
+                    d="M26.775,52.02h201.96c14.364,0,26.01-11.646,26.01-26.01S243.099,0,228.735,0H26.775C12.411,0,0.765,11.646,0.765,26.01
+			S12.411,52.02,26.775,52.02z"
+                  />
+                  <path
+                    d="M26.775,186.66h361.08c14.363,0,26.01-11.646,26.01-26.01c0-14.364-11.646-26.01-26.01-26.01H26.775
+			c-14.364,0-26.01,11.646-26.01,26.01C0.765,175.014,12.411,186.66,26.775,186.66z"
+                  />
+                  <path
+                    d="M26.775,321.3h312.121c14.363,0,26.01-11.646,26.01-26.01c0-14.363-11.646-26.01-26.01-26.01H26.775
+			c-14.364,0-26.01,11.646-26.01,26.01C0.765,309.654,12.411,321.3,26.775,321.3z"
+                  />
+                  <path
+                    d="M436.815,411.57H26.775c-14.364,0-26.01,11.646-26.01,26.01c0,14.364,11.646,26.01,26.01,26.01h410.041
+			c14.363,0,26.01-11.646,26.01-26.01C462.825,423.217,451.179,411.57,436.815,411.57z"
+                  />
+                </g>
+              </g>
             </svg>
             {/* </div> */}
             <svg
@@ -59,19 +89,18 @@ const TopNavBar = () => {
                 0
               </span>
             </button>
- 
-          {/* Login */}
-          <button className="px-6 py-2.5 border-2 border-[#f0ebe7] text-[#4a3a35] font-bold rounded-xl text-sm hover:border-[#34c388] hover:text-[#34c388] transition-all flex items-center gap-2">
-            <User size={18} />
-            Masuk
-          </button>
 
-          {/* Register/Sell */}
-          <button className="px-6 py-2.5 bg-[#34c388] text-white font-bold rounded-xl text-sm hover:bg-[#5a4239] transition-all shadow-lg shadow-[#6b4f44]/10 flex items-center gap-2">
-            <Store size={18} />
-            Mulai Jualan
-          </button>
-         
+            {/* Login */}
+            <button className="px-6 py-2.5 border-2 border-[#f0ebe7] text-[#34c388] font-bold rounded-xl text-sm hover:border-[#34c388] hover:text-[#34c388] transition-all flex items-center gap-2">
+              <User size={18} />
+              Masuk
+            </button>
+
+            {/* Register/Sell
+            <button className="px-6 py-2.5 bg-[#34c388] text-white font-bold rounded-xl text-sm hover:bg-[#5a4239] transition-all shadow-lg shadow-[#6b4f44]/10 flex items-center gap-2">
+              <Store size={18} />
+              Mulai Jualan
+            </button> */}
           </div>
         </div>
 
@@ -92,67 +121,59 @@ const TopNavBar = () => {
         </div>
 
         <div className="bg-[#fefce8]">
-            <div className="max-w-7xl mx-auto flex justify-center gap-8 text-[11px] font-semibold text-[#854d0e]">
-
-   <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
-
-            🐾 Transaksimu jadi lebih berarti di IndahMall!
-          </span>
-          <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
-            🤝 Ayo Bantu UMKM Lokal
-          </span>
-          <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
-            🛡️ Transaksi Dijamin Aman
-          </span>
-          <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
-            ✨ Harga Terbaik Buat Kamu
-          </span>
-            </div>
-  </div>
-
+          <div className="max-w-7xl mx-auto flex justify-center gap-8 text-[11px] font-semibold text-[#854d0e]">
+            <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
+              🐾 Transaksimu jadi lebih berarti di IndahMall!
+            </span>
+            <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
+              🤝 Ayo Bantu UMKM Lokal
+            </span>
+            <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
+              🛡️ Transaksi Dijamin Aman
+            </span>
+            <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
+              ✨ Harga Terbaik Buat Kamu
+            </span>
+          </div>
+        </div>
       </div>
 
-<div className="hidden md:block">
+      <div className="hidden md:block">
+        {/* Top Utility */}
 
-  {/* Top Utility */}
+        <div className="bg-[#fef8f3]  ">
+          <div className="max-w-7xl mx-auto px-6 py-2 flex justify-end gap-6">
+            <a
+              href="#"
+              className="text-[11px] font-medium text-[#8d7a74] hover:text-[#34c388] transition-colors"
+            >
+              IndahMall Classified
+            </a>
+            <a
+              href="#"
+              className="text-[11px] font-medium text-[#8d7a74] hover:text-[#34c388] transition-colors"
+            >
+              Jual di IndahMall
+            </a>
+            <a
+              href="#"
+              className="text-[11px] font-medium text-[#8d7a74] hover:text-[#34c388] transition-colors"
+            >
+              Artikel
+            </a>
+          </div>
+        </div>
 
-  <div className="bg-[#fef8f3]  ">
+        {/* Main */}
 
-    <div className="max-w-7xl mx-auto px-6 py-2 flex justify-end gap-6">
-
-     <a
-            href="#"
-            className="text-[11px] font-medium text-[#8d7a74] hover:text-[#34c388] transition-colors"
-          >
-            IndahMall Classified
-          </a>
-          <a
-            href="#"
-            className="text-[11px] font-medium text-[#8d7a74] hover:text-[#34c388] transition-colors"
-          >
-            Jual di IndahMall
-          </a>
-          <a
-            href="#"
-            className="text-[11px] font-medium text-[#8d7a74] hover:text-[#34c388] transition-colors"
-          >
-            Artikel
-          </a>
-
-    </div>
-
-  </div>
-
-  {/* Main */}
-
-  <div className="max-w-7xl mx-auto px-6 py-4 flex items-center gap-6">
-{/* Logo */}
-        <div className="flex items-center gap-2 shrink-0">
-          {/* <div className="w-8 h-8 bg-[#34c388] squared-lg flex items-center justify-center text-white">
+        <div className="max-w-7xl mx-auto px-6 py-4 flex items-center gap-6">
+          {/* Logo */}
+          <div className="flex items-center gap-2 shrink-0">
+            {/* <div className="w-8 h-8 bg-[#34c388] squared-lg flex items-center justify-center text-white">
             <span className="font-bold text-xl">i</span>
           </div> */}
 
-          <svg
+            <svg
               viewBox="0 0 24 24"
               className="w-5 h-5 text-[#34c388]"
               fill="currentColor"
@@ -164,95 +185,78 @@ const TopNavBar = () => {
               <rect x="17" y="4" width="4" height="16" rx="1" />
             </svg>
 
-          <span className="text-2xl font-bold tracking-tight text-[#34c388]">
-            IndahMall
-          </span>
-        </div>
+            <span className="text-2xl font-bold tracking-tight text-[#34c388]">
+              IndahMall
+            </span>
+          </div>
 
-        {/* Search Section */}
-        <div className="flex-1 flex items-center gap-2 max-w-3xl">
-          {/* Category Dropdown */}
-          <button className="flex items-center gap-2 px-4 py-2.5 bg-[#f8f3ee] border border-[#ded9d4] rounded-xl text-sm font-medium text-[#4a3a35] hover:bg-[#f0ebe7] transition-all shrink-0">
-            Semua Kategori
-            <ChevronDown size={16} className="text-[#8d7a74]" />
-          </button>
+          {/* Search Section */}
+          <div className="flex-1 flex items-center gap-2 max-w-3xl">
+            {/* Category Dropdown */}
+            <button className="flex items-center gap-2 px-4 py-2.5 bg-[#f8f3ee] border border-[#ded9d4] rounded-xl text-sm font-medium text-[#4a3a35] hover:bg-[#f0ebe7] transition-all shrink-0">
+              Semua Kategori
+              <ChevronDown size={16} className="text-[#8d7a74]" />
+            </button>
 
-          {/* Search Input */}
-          <div className="relative flex-1 group">
-            <input
-              type="text"
-              placeholder="Cari di IndahMall..."
-              className="w-full px-5 py-2.5 bg-white border-2 border-[#f8f3ee] rounded-xl outline-none focus:border-[#34c388] transition-all text-sm placeholder:text-[#ded9d4]"
-            />
-            <button className="absolute right-1 top-1 bottom-1 px-4 bg-[#34c388] text-white rounded-lg hover:bg-[#b07d6c] transition-colors shadow-sm">
-              <Search size={18} />
+            {/* Search Input */}
+            <div className="relative flex-1 group">
+              <input
+                type="text"
+                placeholder="Cari di IndahMall..."
+                className="w-full px-5 py-2.5 bg-white border-2 border-[#f8f3ee] rounded-xl outline-none focus:border-[#34c388] transition-all text-sm placeholder:text-[#ded9d4]"
+              />
+              <button className="absolute right-1 top-1 bottom-1 px-4 bg-[#34c388] text-white rounded-lg hover:bg-[#b07d6c] transition-colors shadow-sm">
+                <Search size={18} />
+              </button>
+            </div>
+          </div>
+
+          {/* Actions */}
+          <div className="flex items-center gap-4 shrink-0">
+            {/* Cart */}
+            <button className="p-2.5 text-[#4a3a35] hover:bg-[#f8f3ee] rounded-xl transition-colors relative">
+              <ShoppingCart size={22} />
+              <span className="absolute top-1 right-1 w-4 h-4 bg-[#34c388] text-white text-[10px] font-bold flex items-center justify-center rounded-full border-2 border-white">
+                0
+              </span>
+            </button>
+
+            <div className="h-8 w-[1px] bg-[#f0ebe7] mx-1" />
+
+            {/* Login */}
+            <button className="px-6 py-2.5 border-2 border-[#f0ebe7] text-[#4a3a35] font-bold rounded-xl text-sm hover:border-[#34c388] hover:text-[#34c388] transition-all flex items-center gap-2">
+              <User size={18} />
+              Masuk
+            </button>
+
+            {/* Register/Sell */}
+            <button className="px-6 py-2.5 bg-[#34c388] text-white font-bold rounded-xl text-sm hover:bg-[#5a4239] transition-all shadow-lg shadow-[#6b4f44]/10 flex items-center gap-2">
+              <Store size={18} />
+              Mulai Jualan
             </button>
           </div>
         </div>
 
-        {/* Actions */}
-        <div className="flex items-center gap-4 shrink-0">
-          {/* Cart */}
-          <button className="p-2.5 text-[#4a3a35] hover:bg-[#f8f3ee] rounded-xl transition-colors relative">
-            <ShoppingCart size={22} />
-            <span className="absolute top-1 right-1 w-4 h-4 bg-[#34c388] text-white text-[10px] font-bold flex items-center justify-center rounded-full border-2 border-white">
-              0
+        {/* Promo */}
+
+        <div className="bg-[#fefce8]">
+          <div className="max-w-7xl mx-auto flex justify-center gap-8 text-[11px] font-semibold text-[#854d0e]">
+            <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
+              🐾 Transaksimu jadi lebih berarti di IndahMall!
             </span>
-          </button>
-
-          <div className="h-8 w-[1px] bg-[#f0ebe7] mx-1" />
-
-          {/* Login */}
-          <button className="px-6 py-2.5 border-2 border-[#f0ebe7] text-[#4a3a35] font-bold rounded-xl text-sm hover:border-[#34c388] hover:text-[#34c388] transition-all flex items-center gap-2">
-            <User size={18} />
-            Masuk
-          </button>
-
-          {/* Register/Sell */}
-          <button className="px-6 py-2.5 bg-[#34c388] text-white font-bold rounded-xl text-sm hover:bg-[#5a4239] transition-all shadow-lg shadow-[#6b4f44]/10 flex items-center gap-2">
-            <Store size={18} />
-            Mulai Jualan
-          </button>
+            <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
+              🤝 Ayo Bantu UMKM Lokal
+            </span>
+            <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
+              🛡️ Transaksi Dijamin Aman
+            </span>
+            <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
+              ✨ Harga Terbaik Buat Kamu
+            </span>
+          </div>
         </div>
-
-  </div>
-
-  {/* Promo */}
-
-  <div className="bg-[#fefce8]">
-            <div className="max-w-7xl mx-auto flex justify-center gap-8 text-[11px] font-semibold text-[#854d0e]">
-
-   <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
-
-            🐾 Transaksimu jadi lebih berarti di IndahMall!
-          </span>
-          <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
-            🤝 Ayo Bantu UMKM Lokal
-          </span>
-          <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
-            🛡️ Transaksi Dijamin Aman
-          </span>
-          <span className="flex items-center gap-1.5 cursor-pointer hover:underline">
-            ✨ Harga Terbaik Buat Kamu
-          </span>
-            </div>
-  </div>
-
-</div>
-
-  
-     </header>
-
-
-
-
-
-
-
-
-
- 
-
+      </div>
+    </header>
   );
 };
 

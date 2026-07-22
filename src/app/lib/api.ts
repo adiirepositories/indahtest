@@ -1,6 +1,7 @@
 // lib/api.ts
 
 import axios from "axios";
+import * as cheerio from "cheerio";
 
 export const api = axios.create({
  baseURL: "https://api-main.tocobagus.net/api/home/",
@@ -12,8 +13,10 @@ export interface Banner {
   imageUrl: string;
   link: string;
 }
-const API_BASE_URL_2 = "https://toco.id/_next/";
- const API_BASE_URL = "https://api-main.tocobagus.net/api/home/";
+
+const API_BASE_URL_2 = "https://toco.id/";
+
+  const API_BASE_URL = "https://api-main.tocobagus.net/api/home/";
 export async function getHomeRecommendations(): Promise<any[]> {
   const res = await fetch(
     `${API_BASE_URL}content?tag=recommendation_listings`,
@@ -24,7 +27,7 @@ export async function getHomeRecommendations(): Promise<any[]> {
   );
 
   if (!res.ok) {
-    throw new Error("Failed to fetch banners");
+    throw new Error("Failed to fetch getHomeRecommendations");
   }
 
   return res.json();
@@ -42,7 +45,7 @@ export async function getHomeIndahSelection(): Promise<any[]> {
   );
 
   if (!res.ok) {
-    throw new Error("Failed to fetch banners");
+    throw new Error("Failed to fetch getHomeIndahSelection");
   }
 
   return res.json();
@@ -59,7 +62,7 @@ export async function getHomeFavorite(): Promise<any[]> {
   );
 
   if (!res.ok) {
-    throw new Error("Failed to fetch banners");
+    throw new Error("Failed to fetch getHomeFavorite");
   }
 
   return res.json();
@@ -76,7 +79,7 @@ export async function getPromoVouchers(): Promise<any[]> {
   );
 
   if (!res.ok) {
-    throw new Error("Failed to fetch banners");
+    throw new Error("Failed to fetch getPromoVouchers");
   }
 
   return res.json();
@@ -84,16 +87,27 @@ export async function getPromoVouchers(): Promise<any[]> {
 
 export async function getHomeBanners(): Promise<any[]> {
   const res = await fetch(
-    `${API_BASE_URL_2}data/VSvtCOu4hPesfnc54J0H-/id.json`,
+    `${API_BASE_URL_2}`,
     {
       cache: "no-store", // SSR every request
       // or next: { revalidate: 300 } for ISR
+       headers: {
+      "User-Agent": "Mozilla/5.0",
+    },
     }
   );
+ const html = await res.text();
+
+  const $ = cheerio.load(html);
+
+  const nextData = $("#__NEXT_DATA__").html();
 
   if (!res.ok) {
-    throw new Error("Failed to fetch banners");
+    
+    throw new Error("Failed to fetch getHomeBanners");
   }
 
-  return res.json();
-}
+  const json = JSON.parse(nextData || "{}");
+console.log("Fetched Banners Data:", json.props.pageProps.mainBanners);
+  return json.props;
+ }
